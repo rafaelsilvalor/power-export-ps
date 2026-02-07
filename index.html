@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>ProductionFlow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Session 1: Configuration -->
+        <section id="config-section" class="panel-section">
+            <header>
+                <h2>Configuration</h2>
+                <div class="status-indicator" id="root-status">Checking Root...</div>
+            </header>
+
+            <div class="input-group">
+                <label>Root Directory</label>
+                <div class="path-display-row">
+                    <div id="rootPathDisplay" class="path-display" title="No root selected">No root selected</div>
+                    <button id="btnSelectRoot" class="btn-icon" title="Select Folder">📁</button>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Product Name</label>
+                <input type="text" id="productName" placeholder="e.g. Nike">
+            </div>
+
+            <div class="input-group">
+                <label>Prefix</label>
+                <input type="text" id="prefix" placeholder="e.g. Social">
+            </div>
+
+            <div class="input-group">
+                <label>File Name</label>
+                <input type="text" id="fileName" placeholder="e.g. 001">
+            </div>
+
+            <div class="input-group">
+                <label>Postfix</label>
+                <input type="text" id="postfix" placeholder="e.g. Feed">
+            </div>
+
+            <div class="input-group">
+                <label>Separator</label>
+                <select id="separator">
+                    <option value="_">_ (Underscore)</option>
+                    <option value="-">- (Hyphen)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Preview</label>
+                <div id="previewPath" class="code-preview">/Product/Prefix_Product_File...</div>
+            </div>
+        </section>
+
+        <!-- Session 2: Actions -->
+        <section id="actions-section" class="panel-section disabled">
+            <header>
+                <h2>Actions</h2>
+            </header>
+
+            <div class="action-grid">
+                <button id="btnSaveMain" class="btn-primary">
+                    <span class="icon">💾</span>
+                    <span class="text">Save Main PSD</span>
+                </button>
+
+                <button id="btnSaveVersion" class="btn-secondary">
+                    <span class="icon">📑</span>
+                    <span class="text">Save Version</span>
+                </button>
+
+                <button id="btnExport" class="btn-accent">
+                    <span class="icon">🚀</span>
+                    <span class="text">Export Preview</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Console / Status Log -->
+        <div id="console-log" class="console-log">Ready...</div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

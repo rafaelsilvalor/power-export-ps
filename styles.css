@@ -1,0 +1,108 @@
+/* Technical/Industrial Design System */
+:root {
+    /* Palette - High Contrast technical */
+    --bg-app: #1e1e1e;
+    --bg-panel: #252526;
+    --bg-input: #111111;
+    --text-primary: #e0e0e0;
+    --text-muted: #888888;
+
+    /* Accents - No Purple allowed */
+    --accent-primary: #00ff41;
+    /* Cyber Green */
+    --accent-secondary: #ff3300;
+    /* Industrial Orange */
+    --accent-tertiary: #00aaff;
+    /* Display Blue */
+    --border-color: #333333;
+    --border-active: #555555;
+
+    /* Geometry */
+    --radius-sharp: 0px;
+    --radius-tech: 2px;
+
+    /* Spacing */
+    --space-xs: 4px;
+    --space-s: 8px;
+    --space-m: 12px;
+    --space-l: 16px;
+}
+
+* {
+    box-sizing: border-box;
+    user-select: none;
+    cursor: default;
+}
+
+body {
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    font-family: "Segoe UI", "San Francisco", sans-serif;
+    font-size: 11px;
+    margin: 0;
+    padding: var(--space-m);
+    overflow-y: auto;
+    width: 100%;
+    height: 100%;
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+    margin: 0;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 10px;
+    color: var(--text-muted);
+}
+
+/* Layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+}
+
+.panel-section {
+    border: 1px solid var(--border-color);
+    background: var(--bg-panel);
+    padding: var(--space-m);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-m);
+}
+
+.panel-section.disabled {
+    opacity: 0.4;
+    pointer-events: none;
+    /* filter: grayscale(1); Removed potential UXP rendering issue */
+}
+
+/* ... */
+
+.action-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-s);
+}
+
+.action-grid>button {
+    flex: 1 1 45%;
+    /* Grow, shrink, basis */
+}
+
+#btnExport {
+    flex: 1 1 100%;
+    /* Full width */
+}
+
+/* Console */
+.console-log {
+    font-family: monospace;
+    font-size: 9px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border-color);
+    padding-top: var(--space-s);
+}
